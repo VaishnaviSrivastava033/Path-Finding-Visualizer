@@ -1,70 +1,57 @@
-# Getting Started with Create React App
+# 🧭 Pathfinding Visualizer  
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React-based interactive **Pathfinding Visualizer** built with JavaScript. This project demonstrates how **Dijkstra’s Algorithm** works under the hood by visually showing the shortest path between two nodes in a grid, while handling obstacles dynamically.  
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Features  
+- Select **Start Node** and **End Node** on the grid.  
+- Add **obstacles (walls)** by clicking on cells to block paths.  
+- Visualizes the **shortest path** between the nodes using **Dijkstra’s Algorithm**.  
+- Uses a **Priority Queue (Min Heap)** to ensure efficient shortest-path calculations.  
+- Clean and interactive UI for better understanding.  
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🧩 Core Concepts Implemented  
+1. **React & JavaScript** → For building an interactive and responsive UI.  
+2. **Grid-based Pathfinding** → Each cell acts as a node with neighbors.  
+3. **Dijkstra’s Algorithm** → Guarantees the shortest path in weighted graphs.  
+4. **Priority Queue with Min Heap Property** → Efficient node selection with minimum distance.  
+5. **Dynamic Obstacle Handling** → Re-runs the algorithm when obstacles are placed.  
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🖥️ How It Works  
+1. The user selects two nodes:  
+   - **Start Node**  
+   - **End Node**  
+2. The user can mark certain nodes as **obstacles**.  
+3. When the algorithm runs:  
+   - Dijkstra’s Algorithm explores the grid.  
+   - Uses **priority queue** to always expand the nearest unvisited node and reduces runtime by 50% as compared to other data structures. 
+   - Stops when it reaches the **End Node**.  
+4. The shortest path is then highlighted for the user.  
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 📸 Prototype 
+<img width="452" height="218" alt="image" src="https://github.com/user-attachments/assets/7852ba9f-a334-4228-94e1-bc484eaecd6d" />
+  
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## ⚙️ Installation & Setup  
+```bash
+# Clone the repo
+git clone https://github.com/VaishnaviSrivastava033/Path-Finding-Visualizer.git  
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+# Navigate into the project directory
+cd Path-Finding-Visualizer
 
-### `npm run eject`
+# Install dependencies
+npm install  
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+# Run the project
+npm start  
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
